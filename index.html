@@ -104,6 +104,14 @@
       margin-bottom: 8px;
     }
 
+    code {
+      background-color: #F1F5F9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      color: #0F172A;
+    }
+
     a {
       color: var(--brand);
       text-decoration: none;
@@ -138,19 +146,19 @@
 
   <header>
     <h1>Privacy Policy</h1>
-    <p>SPR Compressor &bull; Effective Date: October 27, 2026</p>
+    <p>SPR Compressor &bull; Effective Date: December 9, 2026</p>
   </header>
 
   <main class="container">
     <div class="highlight-banner">
       <strong>100% On-Device Media Processing</strong>
-      <span>Your photos and videos never leave your phone. All image and video compression happens locally on your device without uploading media files to any external server.</span>
+      <span>Your photos and videos never leave your phone. All image and video compression happens locally on your device without uploading your personal media files to any external server.</span>
     </div>
 
     <section class="card">
       <h2>1. Introduction</h2>
       <p>
-        Welcome to <strong>SPR Compressor</strong> ("we," "our," or "us"). This Privacy Policy explains how our Android mobile application handles information, permissions, and device resources when you use SPR Compressor to compress, resize, and manage photos and videos.
+        Welcome to <strong>SPR Compressor</strong> ("we," "our," or "us"). This Privacy Policy explains how our Android mobile application handles information, permissions, advertising services, and device resources when you use SPR Compressor to compress, resize, and manage photos and videos.
       </p>
       <p>
         By installing or using SPR Compressor, you agree to the practices described in this Privacy Policy.
@@ -165,14 +173,17 @@
       <ul>
         <li><strong>Media Files (Photos &amp; Videos):</strong> We do not collect, transmit, store, or share your photos, videos, EXIF metadata, or location tags on any remote server. Every compression operation runs directly on your device hardware.</li>
         <li><strong>Local App Data:</strong> Your compression history, output records, custom save folder preferences, and compression presets are stored strictly locally on your device using Android local storage (Room Database and DataStore Preferences).</li>
+        <li><strong>Advertising &amp; Diagnostic Data (Third-Party SDKs):</strong> To keep the app free to use, we display ads through Unity Ads. While we do not directly collect personal identity data, our third-party advertising and messaging partners may automatically collect limited device and usage information—such as your Android Advertising ID (<code>AD_ID</code>), IP address, approximate region (derived from IP), device model, operating system version, app interactions, and ad performance metrics.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>3. Device Permissions We Request</h2>
-      <p>To function properly, SPR Compressor requests only the minimum Android permissions needed for its core features:</p>
+      <p>To function properly, SPR Compressor requests only the Android permissions needed for its core features and ad delivery:</p>
       <ul>
-        <li><strong>Photos and Videos / Storage Access (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, and legacy storage permissions on older Android versions):</strong> Used solely to display your device media inside the picker, compress the files you select, and save the compressed output to your device or chosen folder.</li>
+        <li><strong>Photos and Videos / Storage Access (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, and legacy storage permissions on older Android versions):</strong> Used solely to display your device media inside the picker, compress the files you select, and save compressed outputs to your device or chosen folder.</li>
+        <li><strong>Internet &amp; Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used to load and display advertisements via Unity Ads and deliver app notifications via Firebase Cloud Messaging. Media compression itself does not upload any files over the internet.</li>
+        <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Unity Ads for ad serving, frequency capping, analytics, and fraud prevention.</li>
         <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission used to notify you about compression status or important app updates. You can disable notifications anytime in your Android system settings.</li>
       </ul>
     </section>
@@ -180,9 +191,13 @@
     <section class="card">
       <h2>4. Third-Party Services</h2>
       <p>
-        While your media files remain 100% offline on your device, the app may use standard Google services for push messaging and reliability:
+        While your personal photos and videos remain offline on your device, SPR Compressor uses the following third-party services for advertising and push messaging:
       </p>
       <ul>
+        <li>
+          <strong>Unity Ads (Unity Technologies):</strong> Used to display banner, interstitial, and optional rewarded advertisements inside the app. Unity may collect device identifiers (including Google Advertising ID), IP address, device specifications, and ad engagement data to serve and measure ads. For full details, please review the
+          <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>.
+        </li>
         <li>
           <strong>Firebase Cloud Messaging (Google LLC):</strong> Used to deliver app notifications. Firebase may process anonymous device instance identifiers or push tokens solely to route notifications to your device. Learn more at the
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
@@ -191,41 +206,41 @@
     </section>
 
     <section class="card">
-      <h2>5. Data Retention and Deletion</h2>
+      <h2>5. Your Privacy Choices, Retention, and Deletion</h2>
       <p>
-        Because SPR Compressor stores your compression history and preferences locally on your device, you have full control over your data at all times:
+        You remain in control of your local media files and advertising preferences at all times:
       </p>
       <ul>
-        <li>You can delete compressed files directly from your device gallery or file manager at any time.</li>
-        <li>Clearing the app's storage in Android Settings or uninstalling SPR Compressor permanently removes all locally saved history and preferences.</li>
+        <li><strong>Local Files &amp; History:</strong> You can delete compressed files directly from your device gallery or file manager at any time. Clearing the app's storage in Android Settings or uninstalling SPR Compressor permanently removes all locally saved history and preferences.</li>
+        <li><strong>Advertising ID &amp; Ad Personalization Opt-Out:</strong> You can limit ad tracking, opt out of personalized ads, or reset/delete your Advertising ID anytime via your Android device's <strong>Settings &rarr; Privacy &rarr; Ads</strong> (or <strong>Settings &rarr; Google &rarr; Ads</strong>).</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>6. Data Security</h2>
       <p>
-        We prioritize your privacy by designing SPR Compressor to process media locally on your device. Since your photos and videos are never uploaded over the internet during compression, the risk of external interception or cloud exposure of your personal media is eliminated.
+        We prioritize your privacy by designing SPR Compressor to process all photos and videos locally on your device. Because your media files are never uploaded during compression, the risk of cloud exposure of your personal photos and videos is eliminated. Third-party SDK communications (such as ad requests and push messaging) are transmitted over encrypted HTTPS connections.
       </p>
     </section>
 
     <section class="card">
       <h2>7. Children's Privacy</h2>
       <p>
-        SPR Compressor does not knowingly collect personally identifiable information from anyone, including children under the age of 13. If you believe that a child has provided personal information to us via support communication, please contact us so we can promptly delete it.
+        SPR Compressor is not directed toward children under the age of 13, and we do not knowingly collect personally identifiable information from anyone, including children under 13. If you believe that a child has provided personal information to us via support communication, please contact us so we can promptly delete it.
       </p>
     </section>
 
     <section class="card">
       <h2>8. Changes to This Privacy Policy</h2>
       <p>
-        We may update our Privacy Policy from time to time to reflect app improvements or legal requirements. Any changes will be posted on this page with an updated "Effective Date" at the top.
+        We may update our Privacy Policy from time to time to reflect app improvements, SDK updates, or legal requirements. Any changes will be posted on this page with an updated "Effective Date" at the top.
       </p>
     </section>
 
     <section class="card">
       <h2>9. Contact Us</h2>
       <p>
-        If you have any questions or suggestions regarding this Privacy Policy or SPR Compressor, please contact us at:
+        If you have any questions, privacy requests, or suggestions regarding this Privacy Policy or SPR Compressor, please contact us at:
       </p>
       <p>
         <strong>Email:</strong> <a href="mailto:kholosbd@gmail.com">kholosbd@gmail.com</a>
